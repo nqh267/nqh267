@@ -12,7 +12,7 @@
 <br/>
 
 ### 👨‍💻 Về bản thân
-Xin chào! Mình là **Huy** (`nqh267`) — một lập trình viên đam mê đào sâu vào kiến trúc bên trong của hệ điều hành Android và xây dựng các hệ thống web tự động hóa.
+Xin chào! Mình là **Huy** (`NQH267`) — một lập trình viên đam mê đào sâu vào kiến trúc bên trong của hệ điều hành Android và xây dựng các hệ thống web tự động hóa.
 
 - 🔬 **Lĩnh vực chính:** Reverse Engineering (Smali/DEX, Native ARM64), phát triển module **Zygisk / Xposed / LSPosed** và tinh chỉnh giao diện hệ thống (SystemUI).
 - ⚙️ **Hệ thống & Phần cứng:** Biên dịch **Custom AOSP ROM**, tinh chỉnh **Linux Kernel** (KernelSU / SUSFS) cho các thiết bị chạy chip MediaTek Dimensity & Snapdragon.
